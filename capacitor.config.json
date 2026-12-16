@@ -1,0 +1,9 @@
+{
+  "appId": "com.bananablaster.game",
+  "appName": "Banana Blaster",
+  "webDir": "www",
+  "backgroundColor": "#1b1030",
+  "android": {
+    "backgroundColor": "#1b1030"
+  }
+}
